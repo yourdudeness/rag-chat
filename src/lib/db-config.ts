@@ -1,0 +1,9 @@
+import { neon } from "@neondatabase/serverless";
+import { config } from "dotenv";
+import { drizzle } from "drizzle-orm/better-sqlite3";
+
+config({ path: ".env.local" });
+
+const sql = neon(process.env.NEON_DATABASE_URL!);
+
+export const db = drizzle(sql);
