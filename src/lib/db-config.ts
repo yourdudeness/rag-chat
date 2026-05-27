@@ -1,6 +1,6 @@
 import { neon } from "@neondatabase/serverless";
 import { config } from "dotenv";
-import { drizzle } from "drizzle-orm/better-sqlite3";
+import { drizzle } from "drizzle-orm/neon-http";
 
 config({ path: ".env.local" });
 
